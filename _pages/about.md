@@ -15,7 +15,6 @@ Previously, during my MSc in Biostatistics, I completed my practicum at Dr. Zahr
 
 ## Upcoming Events
 
-{% include event-list.html %}
 
 ## Recent Highlights
 
