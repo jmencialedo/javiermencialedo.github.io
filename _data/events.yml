@@ -1,0 +1,12 @@
+# Shown on the home page and on /events/.
+# Add an entry to list an event; delete it once it has passed.
+
+- title: "DSI Talent Showcase 2027"
+  date: 2027-01-27
+  time: "2:00–6:00 pm"
+  type: "Poster"
+  location: "700 University Ave, Toronto, ON"
+  host: "Data Sciences Institute, University of Toronto"
+  description: "Presenting a poster on how true risk and recording changes in outcomes affect risk prediction models."
+  url: "https://datasciences.utoronto.ca/talent-showcase/"
+  register: "https://luma.com/80kng33e"
