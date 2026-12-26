@@ -13,12 +13,6 @@ In 2026, I also concurrently interned in the Oncology Outcomes Research departme
 
 Previously, during my MSc in Biostatistics, I completed my practicum at Dr. Zahra Shakeri's [HIVE Lab](https://www.hivelab-uoft.ca/), developing longitudinal mortality prediction models for patients with prostate cancer. I was also a Research Assistant at the [ReSTORE Lab](https://www.restore.rehab/), using machine learning to predict functional decline and work disability in patients with SLE.
 
-## Research
-
-* **Prediction when recording changes:** how risk prediction models behave when the way an outcome is recorded shifts over time, and how to separate that shift from a real change in risk.
-* **Work disability in lupus:** early-warning models and employment trajectories for people with SLE, using long-term data from the Toronto Lupus Clinic.
-* **Oncology outcomes:** real-world evidence studies, and dynamic mortality prediction in metastatic castration-resistant prostate cancer.
-
 ## Upcoming Events
 
 {% include event-list.html %}
