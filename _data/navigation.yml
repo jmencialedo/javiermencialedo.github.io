@@ -14,7 +14,9 @@ main:
   - title: "Talks"
     url: /talks/    
 
-  
+  - title: "Upcoming Events"
+    url: /events/
+    
   - title: "CV"
     url: /cv/
     
