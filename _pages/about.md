@@ -9,9 +9,9 @@ redirect_from:
 
 <p class="intro">I am a first-year PhD student in Biostatistics at the <a href="https://www.dlsph.utoronto.ca/">Dalla Lana School of Public Health</a>, University of Toronto, supervised by Dr. George Tomlinson. I work on risk prediction and causal inference for chronic conditions, with a focus on systemic lupus erythematosus (SLE).</p>
 
-I am also an intern in Oncology Outcomes Research at AstraZeneca, where I support real-world evidence studies.
+In 2026, I also concurrently interned in the Oncology Outcomes Research department at AstraZeneca, where I supported real-world evidence studies.
 
-During my MSc in Biostatistics, I completed my practicum at Dr. Zahra Shakeri's [HIVE Lab](https://www.hivelab-uoft.ca/), developing longitudinal mortality prediction models for patients with prostate cancer. I was also a Research Assistant at the [ReSTORE Lab](https://www.restore.rehab/), using machine learning to predict functional decline and work disability in patients with SLE.
+Previously, during my MSc in Biostatistics, I completed my practicum at Dr. Zahra Shakeri's [HIVE Lab](https://www.hivelab-uoft.ca/), developing longitudinal mortality prediction models for patients with prostate cancer. I was also a Research Assistant at the [ReSTORE Lab](https://www.restore.rehab/), using machine learning to predict functional decline and work disability in patients with SLE.
 
 ## Research
 
